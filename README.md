@@ -73,7 +73,6 @@ Isso permite comparar a complexidade prática dos três algoritmos em diferentes
 
 ## Exemplos de uso
 
-Para análise comparativa, recomenda-se capturar screenshots em três cenários:
     - Segmento totalmente dentro da janela
     - Segmento totalmente fora da janela
     - Segmento parcialmente cortado pela janela
